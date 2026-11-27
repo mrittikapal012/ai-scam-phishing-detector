@@ -291,13 +291,11 @@ async function generateAnalysisWithRetry(
   contents: string
 ) {
   const attempts: ReadonlyArray<{
-    model: 'gemini-3.1-flash-lite' | 'gemini-4-hydrogen';
+    model: 'gemini-3.1-flash-lite';
     thinkingLevel: ThinkingLevel;
     timeoutMs: number;
   }> = [
-    { model: 'gemini-3.1-flash-lite', thinkingLevel: ThinkingLevel.MINIMAL, timeoutMs: 10000 },
-    { model: 'gemini-4-hydrogen', thinkingLevel: ThinkingLevel.LOW, timeoutMs: 10000 },
-    { model: 'gemini-3.1-flash-lite', thinkingLevel: ThinkingLevel.MINIMAL, timeoutMs: 10000 },
+    { model: 'gemini-3.1-flash-lite', thinkingLevel: ThinkingLevel.MINIMAL, timeoutMs: 15000 },
   ];
 
   let lastError: unknown;
