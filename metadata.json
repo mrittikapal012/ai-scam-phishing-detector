@@ -1,0 +1,6 @@
+{
+  "name": "AI Scam & Phishing Detector",
+  "description": "Analyse suspicious SMS messages, WhatsApp chats, emails, and links using AI to spot phishing signs, impersonation, fake offers, and get plain-English safety guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
